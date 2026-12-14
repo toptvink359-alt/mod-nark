@@ -1,0 +1,15 @@
+{
+  "item.smuggle.blue_crystal": "Blue Crystal",
+  "item.smuggle.liquid_crystal": "Liquid Blue Crystal",
+  "item.smuggle.truck": "Smuggler Truck",
+  "block.smuggle.customs_post": "Customs Post",
+  "entity.smuggle.truck": "Truck",
+  "stash.smuggle.wheels": "Wheel stash",
+  "stash.smuggle.tank": "Tank",
+  "stash.smuggle.seat": "Under the seat",
+  "stash.smuggle.rear": "Rear stash",
+  "customs.smuggle.no_truck": "No truck nearby",
+  "customs.smuggle.check": "Checking: %s",
+  "customs.smuggle.found": "Stash found! You lose.",
+  "customs.smuggle.clean": "All clear, drive on!"
+}

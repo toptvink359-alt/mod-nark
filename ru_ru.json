@@ -1,0 +1,15 @@
+{
+  "item.smuggle.blue_crystal": "Синий кристалл",
+  "item.smuggle.liquid_crystal": "Жидкий синий кристалл",
+  "item.smuggle.truck": "Грузовик контрабандиста",
+  "block.smuggle.customs_post": "Пост таможни",
+  "entity.smuggle.truck": "Грузовик",
+  "stash.smuggle.wheels": "Тайник в шинах",
+  "stash.smuggle.tank": "Цистерна",
+  "stash.smuggle.seat": "Под сиденьем",
+  "stash.smuggle.rear": "Задний тайник",
+  "customs.smuggle.no_truck": "Рядом нет грузовика",
+  "customs.smuggle.check": "Проверяют: %s",
+  "customs.smuggle.found": "Тайник найден! Ты проиграл.",
+  "customs.smuggle.clean": "Чисто, проезжай!"
+}

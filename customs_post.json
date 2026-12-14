@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "smuggle:block/customs_post"
+    }
+  }
+}
